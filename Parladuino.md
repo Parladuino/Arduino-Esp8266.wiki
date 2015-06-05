@@ -1,13 +1,13 @@
 Es la clase principal de esta librería.
 
-Permite:
+**Permite:**
 
 * Crear, mantener y reiniciar automaticamente una conexión con Parladuino.
-* Enviar mensajes
-* Recibir mensajes.
-* Responder mensajes.
+* Recibir mensajes de otros dispositivos.
 * Interpretar los mensajes entrantes.
-* Ejecutar las ordenes provenientes en el mensaje.
-* Leer y escribir valores de pin de un Arduino automaticamente.
+* Aplicar cambios en los pines.
+* Relevar el estado de los pines. 
+* Responder al dispositivo remitente o a su grupo según lo indique el mensaje.
+
 
 
