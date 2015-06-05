@@ -39,7 +39,7 @@
 
  _parámetros:_
 
- _message_: un objeto del tipo _ParladuinoMessage _ que sera serializado según lo que se reciba por el puerto serial.
+ _message_: un objeto del tipo _ParladuinoMessage _ que sera actualizado con los datos recibidos por el puerto serial.
 
 
 * `void apply(ParladuinoMessage &message)`
