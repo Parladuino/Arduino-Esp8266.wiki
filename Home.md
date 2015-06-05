@@ -1,6 +1,6 @@
 # Bienvenidos al wiki de Arduino-Esp8266 !
 
-Esta librería nos permite conectar un Arduino, usando Esp8266 como placa WiFi, con el servicio de [Parladuino](http://www.mind-tech.com.ar/Parladuino).
+Esta librería nos permite conectar un Arduino, usando Esp8266 como placa WiFi, con otros dispositivos a través del servicio que brinda [Parladuino](http://www.mind-tech.com.ar/Parladuino).
 
 Parladuino se encuentra en estado Beta, por lo tanto se ha desarrollado esta librería con algunas restricciones.
 Esperamos en un futuro no muy lejano ir ampliando las posibilidades que este servicio ofrece.
