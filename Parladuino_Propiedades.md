@@ -40,4 +40,4 @@ Nombre del grupo al cual pertenece el dispositivo que se conecta.
 
 `unsigned long _lastPing;`
 
-Tiempo transcurrido desde el ultimo ping que se hace para mantener la conexión activa.
+Tiempo transcurrido desde el ultimo ping. 
