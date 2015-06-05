@@ -1,7 +1,7 @@
 * Protocolo
 * Parladuino
   * [Propiedades](https://github.com/Parladuino/Arduino-Esp8266/wiki/Parladuino_Propiedades)
-  * Metodos
+  * [Metodos](https://github.com/Parladuino/Arduino-Esp8266/wiki/Parladuino_Metodos)
   * Funciones
 * Mensajes
   * Propiedades
