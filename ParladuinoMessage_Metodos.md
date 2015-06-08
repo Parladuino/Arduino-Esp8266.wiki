@@ -70,3 +70,14 @@
 ***
 
 **Privados**
+
+* `void init(char* pToID,char* pToGroup)`
+
+ Inicializa la instancia del mensaje con un ID y un grupo de destinatario. 
+
+ _Parámetros:_
+
+ pToID: ID del destinatario del mensaje.
+
+ pToGroup: Grupo del destinatario del mensaje.
+
