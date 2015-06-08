@@ -43,8 +43,8 @@ Pines analógicos y digitales:
 | v             | valor              | int    | 5         |
 
 
-La longitud en bytes representada en las tablas anteriores fue reducida para que un Arduino pueda implementarla sin problemas de memoria. 
-Del lado del servidor esta longitudes pueden ser mas grandes.
+>La longitud en bytes representada en las tablas anteriores fue reducida para que un Arduino pueda implementarla sin problemas de memoria. 
+>Del lado del servidor estas longitudes pueden ser mas grandes.
 
 
 
