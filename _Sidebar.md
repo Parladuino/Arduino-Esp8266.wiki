@@ -15,5 +15,5 @@
   * [Propiedades](https://github.com/Parladuino/Arduino-Esp8266/wiki/ParladuinoGenericPin_Propiedades)
   * [Métodos](https://github.com/Parladuino/Arduino-Esp8266/wiki/ParladuinoGenericPin_Metodos)
   * [Funciones](https://github.com/Parladuino/Arduino-Esp8266/wiki/ParladuinoGenericPin_Funciones)
-* ParladuinoSerializable
+* [ParladuinoSerializable](https://github.com/Parladuino/Arduino-Esp8266/wiki/ParladuinoSerializable)
 * ParladuinoActions
