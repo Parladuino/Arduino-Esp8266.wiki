@@ -8,6 +8,9 @@
 
 `bool joinAP()`
 
+ Retorna _true_ si puede unir al wifi especificado con la propiedad _SSID.
+
+
 `bool startClient()`
 
 `bool doHandShake()`
@@ -27,4 +30,3 @@
 `char readOver(unsigned int timeSpam)`
 
 `bool findOver(const __FlashStringHelper* target,unsigned int timeSpam)`
-
