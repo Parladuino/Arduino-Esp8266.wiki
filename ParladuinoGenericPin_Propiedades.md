@@ -8,13 +8,13 @@
 
 `int value`
   
- valor.
+ Valor.
 
 `char name[5]`
 
- nombre de referencia.
+ Nombre de referencia.
 
 `int8_t pin`
 
- numero.
+ Número.
 
