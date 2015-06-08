@@ -62,13 +62,12 @@
 
 * `virtual void serialize(char (&result)[PARLADUINO_SERIALIZE_STRING_LENGTH]) = 0;`
 
- declaración de método para ser implementado por la clase derivada.
+ declaración de método para ser implementado por la clase derivada.  Debería llamar al método subyacente  _serializeProperty_ o _serializeArrayProperty_ según corresponda.
 
 
 * `virtual void deserialize(char &c) = 0`
 
- declaración de método para ser implementado por la clase derivada. 
-
+ declaración de método para ser implementado por la clase derivada.  Debería llamar al método subyacente  _deserializeObject_ según corresponda.
 
 ***
 
@@ -76,7 +75,7 @@
 
 * `virtual void setProperty() = 0`
 
- declaración de método para ser implementado por la clase derivada. Asigna valores a la propiedades.
+ declaración de método para ser implementado por la clase derivada. Debería asignar valores a la propiedades segun corresponda.
 
 
 * `void writePropertyName(byte index,char (&result)[PARLADUINO_SERIALIZE_STRING_LENGTH])`
