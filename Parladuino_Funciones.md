@@ -10,18 +10,25 @@
 
  Retorna _true_ si puede unir al wifi especificado con la propiedad _SSID.
 
-
 `bool startClient()`
+
+Retorna _true_ si puede configurar el cliente de wifi.
 
 `bool doHandShake()`
 
-`bool send(ParladuinoMessage &arduino)`
+Retorna _true_  si puede negociar una conexión con el servidor de Parladuino.
+
+`bool send(ParladuinoMessage &message)`
+
+Retorna _true_  si puede serializar y enviar un mensaje del tipo _ParladuinoMessage _a través del servidor de Parladuino.
 
 `bool send(char (&data)[PARLADUINO_SERIALIZE_STRING_LENGTH])`
 
-`char* buildMessage (ParladuinoMessage &message)`
+Retorna _true_  si puede enviar un mensaje del tipo _char_ través del servidor de Parladuino.
 
 `bool sendPing()`
+
+Retorna _true_  si puede enviar un Ping al servidor para detectar si la conexión esta aun activa.
 
 ***
 
