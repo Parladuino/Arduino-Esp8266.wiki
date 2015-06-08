@@ -12,7 +12,7 @@
 
 * `void initialize(char* ssid,char* pass,char* user,char* password,char* group,char* id)`
 
- Inicializa una instancia de la clase con parámetros de conexión.
+_Sobrecarga_.Inicializa una instancia de la clase e intenta establecer una conexión con el servidor de Parladuino, usando los siguientes parámetros.
 
  _parámetros:_
 
@@ -31,7 +31,7 @@
 
 * `void initialize()`
 
- Inicializa una instancia de la clase usando los datos de conexión obtenidos la primera vez.
+_Sobrecarga_.Intenta establecer una conexión con el servidor de Parladuino.
 
 * `void listen(ParladuinoMessage &message)`
 
