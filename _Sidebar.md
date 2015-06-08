@@ -1,11 +1,11 @@
 * [Protocolo](https://github.com/Parladuino/Arduino-Esp8266/wiki/Protocolo)
 * [Parladuino](https://github.com/Parladuino/Arduino-Esp8266/wiki/Parladuino)
   * [Propiedades](https://github.com/Parladuino/Arduino-Esp8266/wiki/Parladuino_Propiedades)
-  * [Metodos](https://github.com/Parladuino/Arduino-Esp8266/wiki/Parladuino_Metodos)
+  * [Métodos](https://github.com/Parladuino/Arduino-Esp8266/wiki/Parladuino_Metodos)
   * [Funciones](https://github.com/Parladuino/Arduino-Esp8266/wiki/Parladuino_Funciones)
 * [ParladuinoMessage](https://github.com/Parladuino/Arduino-Esp8266/wiki/ParladuinoMessage)
   * [Propiedades](https://github.com/Parladuino/Arduino-Esp8266/wiki/ParladuinoMessage_Propiedades)
-  * Metodos
+  * [Métodos](https://github.com/Parladuino/Arduino-Esp8266/wiki/ParladuinoMessage_Metodos)
   * Funciones
 * ParladuinoAnalogPin
 * ParladuinoDigitalPin
