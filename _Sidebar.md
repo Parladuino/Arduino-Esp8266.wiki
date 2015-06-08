@@ -7,7 +7,8 @@
   * [Propiedades](https://github.com/Parladuino/Arduino-Esp8266/wiki/ParladuinoMessage_Propiedades)
   * [Métodos](https://github.com/Parladuino/Arduino-Esp8266/wiki/ParladuinoMessage_Metodos)
   * [Funciones](https://github.com/Parladuino/Arduino-Esp8266/wiki/ParladuinoMesagge_Funciones)
-* ParladuinoAnalogPin
+* [ParladuinoAnalogPin](https://github.com/Parladuino/Arduino-Esp8266/wiki/ParladuinoAnalogPin)
+  * [Métodos](https://github.com/Parladuino/Arduino-Esp8266/wiki/ParladuinoMessage_Metodos)
 * ParladuinoDigitalPin
 * ParladuinoGenericPin
 * ParladuinoSerializable
