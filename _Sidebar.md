@@ -4,7 +4,7 @@
   * [Metodos](https://github.com/Parladuino/Arduino-Esp8266/wiki/Parladuino_Metodos)
   * [Funciones](https://github.com/Parladuino/Arduino-Esp8266/wiki/Parladuino_Funciones)
 * [ParladuinoMessage](https://github.com/Parladuino/Arduino-Esp8266/wiki/ParladuinoMessage)
-  * Propiedades
+  * [Propiedades](https://github.com/Parladuino/Arduino-Esp8266/wiki/ParladuinoMessage_Propiedades)
   * Metodos
   * Funciones
 * ParladuinoAnalogPin
