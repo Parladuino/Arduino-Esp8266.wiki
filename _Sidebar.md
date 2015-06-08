@@ -9,7 +9,8 @@
   * [Funciones](https://github.com/Parladuino/Arduino-Esp8266/wiki/ParladuinoMesagge_Funciones)
 * [ParladuinoAnalogPin](https://github.com/Parladuino/Arduino-Esp8266/wiki/ParladuinoAnalogPin)
   * [Métodos](https://github.com/Parladuino/Arduino-Esp8266/wiki/ParladuinoAnalogPin_Metodos)
-* ParladuinoDigitalPin
+* [ParladuinoDigitalPin](https://github.com/Parladuino/Arduino-Esp8266/wiki/ParladuinoDigitalPin)
+  * [Métodos](https://github.com/Parladuino/Arduino-Esp8266/wiki/ParladuinoDigitalPin_Metodos)
 * ParladuinoGenericPin
 * ParladuinoSerializable
 * ParladuinoActions
