@@ -3,8 +3,12 @@
   * [Propiedades](https://github.com/Parladuino/Arduino-Esp8266/wiki/Parladuino_Propiedades)
   * [Metodos](https://github.com/Parladuino/Arduino-Esp8266/wiki/Parladuino_Metodos)
   * [Funciones](https://github.com/Parladuino/Arduino-Esp8266/wiki/Parladuino_Funciones)
-* Mensajes
+* ParladuinoMessage
   * Propiedades
   * Metodos
   * Funciones
-* Pines
+* ParladuinoAnalogPin
+* ParladuinoDigitalPin
+* ParladuinoGenericPin
+* ParladuinoSerializable
+* ParladuinoActions
