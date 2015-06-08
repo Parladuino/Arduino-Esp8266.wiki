@@ -13,7 +13,7 @@
   * [Métodos](https://github.com/Parladuino/Arduino-Esp8266/wiki/ParladuinoDigitalPin_Metodos)
 * [ParladuinoGenericPin](https://github.com/Parladuino/Arduino-Esp8266/wiki/ParladuinoGenericPin)
   * [Propiedades](https://github.com/Parladuino/Arduino-Esp8266/wiki/ParladuinoGenericPin_Propiedades)
-  * [Mátodos]
+  * [Métodos](https://github.com/Parladuino/Arduino-Esp8266/wiki/ParladuinoGenericPin_Metodos)
   * [Funciones]
 * ParladuinoSerializable
 * ParladuinoActions
