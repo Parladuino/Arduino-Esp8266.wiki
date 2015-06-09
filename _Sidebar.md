@@ -18,4 +18,5 @@
 * [ParladuinoSerializable](https://github.com/Parladuino/Arduino-Esp8266/wiki/ParladuinoSerializable)
   * [Propiedades](https://github.com/Parladuino/Arduino-Esp8266/wiki/ParladuinoSerializable_Propiedades)
   * [Métodos](https://github.com/Parladuino/Arduino-Esp8266/wiki/ParladuinoSerializable_Metodos)
+  * [Funciones](https://github.com/Parladuino/Arduino-Esp8266/wiki/ParladuinoSerializable_Funciones)
 * ParladuinoActions
