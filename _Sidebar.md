@@ -1,4 +1,6 @@
 * [Protocolo](https://github.com/Parladuino/Arduino-Esp8266/wiki/Protocolo)
+* [ParladuinoActions](https://github.com/Parladuino/Arduino-Esp8266/wiki/ParladuinoActions)
+* Constantes
 * [Parladuino](https://github.com/Parladuino/Arduino-Esp8266/wiki/Parladuino)
   * [Propiedades](https://github.com/Parladuino/Arduino-Esp8266/wiki/Parladuino_Propiedades)
   * [Métodos](https://github.com/Parladuino/Arduino-Esp8266/wiki/Parladuino_Metodos)
@@ -19,4 +21,3 @@
   * [Propiedades](https://github.com/Parladuino/Arduino-Esp8266/wiki/ParladuinoSerializable_Propiedades)
   * [Métodos](https://github.com/Parladuino/Arduino-Esp8266/wiki/ParladuinoSerializable_Metodos)
   * [Funciones](https://github.com/Parladuino/Arduino-Esp8266/wiki/ParladuinoSerializable_Funciones)
-* ParladuinoActions
