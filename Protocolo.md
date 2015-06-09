@@ -47,5 +47,44 @@ Pines analógicos y digitales:
 >Del lado del servidor esta longitud puede ser mas grandes.
 
 
+**Constantes definidas en la clase para manejar la serialización y deserialización del mensaje.**
+
+```c++
+// Constantes para Pin
+prog_char  PARLADUINO_PIN[] PROGMEM= "\"p\":";
+prog_char  PARLADUINO_NAME[] PROGMEM=  "\"n\":\"";
+prog_char  PARLADUINO_VALUE[] PROGMEM=  "\"v\":";
+
+// Constantes para Mesnajes
+prog_char  PARLADUINO_FROM_ID[] PROGMEM= "\"fi\":\"";
+prog_char  PARLADUINO_FROM_GROUP[] PROGMEM=  "\"fg\":\""; 
+prog_char  PARLADUINO_TO_ID[] PROGMEM=  "\"ti\":\"";
+prog_char  PARLADUINO_TO_GROUP[] PROGMEM= "\"tg\":\""; 
+prog_char  PARLADUINO_ACTION[] PROGMEM= "\"ac\":";
+prog_char  PARLADUINO_ANALOGS[] PROGMEM=  "an\":["; 
+prog_char  PARLADUINO_DIGITALS[] PROGMEM=  "dg\":[";
 
 
+
+// estructura que representa un pin 
+PROGMEM const  char* pinStruct[] =
+{   
+	PARLADUINO_PIN,
+	PARLADUINO_NAME,
+	PARLADUINO_VALUE
+};
+
+// estructura que representa un mensaje
+PROGMEM const  char* messageStruct[] =
+{   
+
+	PARLADUINO_FROM_ID,
+	PARLADUINO_FROM_GROUP, 
+	PARLADUINO_TO_ID,
+	PARLADUINO_TO_GROUP,
+	PARLADUINO_ACTION,
+	PARLADUINO_ANALOGS, 
+	PARLADUINO_DIGITALS
+};
+
+```
