@@ -31,18 +31,13 @@
  debug por puerto serial (quitar para evitar el debug).
 
 
-* `const prog_char PROGMEM PARLADUINO_QUOTATION  = '\"'`
-
- `const prog_char PROGMEM PARLADUINO_COLON  = ':'`
-
- `const prog_char PROGMEM PARLADUINO_OPEN_CURLY  = '{'`
-
- `const prog_char PROGMEM PARLADUINO_CLOSE_CURLY  = '}'`
-
- `const prog_char PROGMEM PARLADUINO_OPEN_BRACKET = '['`
-
- `const prog_char PROGMEM PARLADUINO_CLOSE_BRACKET = ']'`
-
- `const prog_char PROGMEM PARLADUINO_COMMA = ','`
-
- constantes utilies para serializacion y deserealizacion JSON
+```c++
+ const prog_char PROGMEM PARLADUINO_QUOTATION  = '\"'
+ const prog_char PROGMEM PARLADUINO_COLON  = ':'
+ const prog_char PROGMEM PARLADUINO_OPEN_CURLY  = '{'
+ const prog_char PROGMEM PARLADUINO_CLOSE_CURLY  = '}'
+ const prog_char PROGMEM PARLADUINO_OPEN_BRACKET = '['
+ const prog_char PROGMEM PARLADUINO_CLOSE_BRACKET = ']'
+ const prog_char PROGMEM PARLADUINO_COMMA = ','
+```
+ constantes para serializacion y deserealizacion JSON
