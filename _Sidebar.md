@@ -1,6 +1,6 @@
 * [Protocolo](https://github.com/Parladuino/Arduino-Esp8266/wiki/Protocolo)
 * [ParladuinoActions](https://github.com/Parladuino/Arduino-Esp8266/wiki/ParladuinoActions)
-* Constantes
+* [ParladuinoConstantes](https://github.com/Parladuino/Arduino-Esp8266/wiki/ParladuinoConstantes)
 * [Parladuino](https://github.com/Parladuino/Arduino-Esp8266/wiki/Parladuino)
   * [Propiedades](https://github.com/Parladuino/Arduino-Esp8266/wiki/Parladuino_Propiedades)
   * [Métodos](https://github.com/Parladuino/Arduino-Esp8266/wiki/Parladuino_Metodos)
