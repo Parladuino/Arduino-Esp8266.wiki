@@ -1,6 +1,6 @@
-# Bienvenidos al wiki de Arduino-Esp8266 !
-
 ![Parladuino](https://avatars1.githubusercontent.com/u/12731315?v=3&s=460)
+
+# Bienvenidos al wiki de Arduino-Esp8266 !
 
 Esta librería nos permite conectar un Arduino, usando Esp8266 como placa WiFi, con otros dispositivos a través del servicio que brinda [Parladuino](http://www.mind-tech.com.ar/Parladuino).
 
@@ -23,5 +23,4 @@ Esperamos en un futuro no muy lejano ir ampliando las posibilidades que este ser
 
 * Deberá modificarse la librería SoftwareSerial.h de la siguiente forma:`#define _SS_MAX_RX_BUFF 64 // RX buffer size` por `#define _SS_MAX_RX_BUFF 256 // RX buffer size`
   
-
 
